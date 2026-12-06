@@ -8,3 +8,8 @@ https://ggfilfly.github.io/
 * **Bootstrap 5.3** — responsive navigation bar and base UI components
 * **GitHub Pages** — static hosting and continuous deployment
 
+## Roadmap
+
+- [x] Build initial responsive card grid and deploy to GitHub Pages
+- [ ] Add Hero section and Methodology overview
+- [ ] Upload real hardware photos in custom enclosures and link source repositories

@@ -13,3 +13,9 @@ https://ggfilfly.github.io/
 - [x] Build initial responsive card grid and deploy to GitHub Pages
 - [ ] Add Hero section and Methodology overview
 - [ ] Upload real hardware photos in custom enclosures and link source repositories
+
+## Daily Progress
+### Day 1 (Dec 6, 2026) — Initial Layout, CSS Grid & Deployment
+* **What I built:** - I connected Bootstrap to my index.html file and completed navigation bar/cards on my website
+*  **Mistakes & bugs I ran into:** - I mixed up curly and round brackets in minmax() in css file. I also forgot about ';' after flex-direction: column.
+*  **What I learned** - I studied a small part of working with CSS Grid and refreshed my memory about FlexBox and semantic HTML.

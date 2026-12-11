@@ -19,3 +19,8 @@ https://ggfilfly.github.io/
 * **What I built:** I connected Bootstrap to my index.html file and completed navigation bar/cards on my website
 *  **Mistakes & bugs I ran into:** I mixed up curly and round brackets in minmax() in css file. I also forgot about ';' after flex-direction: column.
 *  **What I learned:** I studied a small part of working with CSS Grid and refreshed my memory about FlexBox and semantic HTML.
+
+### Day 2 (Dec 11, 2026) — Switch button (dark/light themes)
+* **What I built:** To be honest, this JS script made AI because I am begginer in this language. My work was in compilation of conditions (if, else) and making of constants (const saved, const themeBtn, const htmlEl). I also made button in navigation bar.
+*  **Mistakes & bugs I ran into:** My main mistake was wrong compilation of conditions, I forgot about ';' and about that all condition is compiling by round brackets. For instance, if (current === 'light') {'condition'} instead if current === ('light')
+*  **What I learned:** I tried to understand logic of this script. I learned compiling of conditions in JS (conditions in JS are similar to conditins in C++)

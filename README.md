@@ -7,7 +7,7 @@ https://ggfilfly.github.io/
 * **CSS3** — custom CSS Grid, Flexbox alignment, and hover animations
 * **Bootstrap 5.3** — responsive navigation bar and base UI components
 * **GitHub Pages** — static hosting and continuous deployment
-* * **JavaScript (ES6)** — scripts (dark/light mode)
+* **JavaScript (ES6)** — scripts (dark/light mode)
 
 ## Roadmap
 

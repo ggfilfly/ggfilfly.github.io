@@ -21,6 +21,6 @@ https://ggfilfly.github.io/
 *  **What I learned:** I studied a small part of working with CSS Grid and refreshed my memory about FlexBox and semantic HTML.
 
 ### Day 2 (Dec 11, 2026) — Switch button (dark/light themes)
-* **What I built:** To be honest, this JS script was written with AI guidance because I am  фbeginner in this language. My work was in compilation of conditions (if, else) and declaring of constants (const saved, const themeBtn, const htmlEl). I also made a button to the navigation bar.
-*  **Mistakes & bugs I ran into:** My main mistake was wrong compilation of conditions, I forgot about ';' and about that all condition is compiling parenttheses. For instance, "if (current === 'light') {'condition'}" instead of "if current === ('light')"
+* **What I built:** To be honest, this JS script was written with AI guidance because I am a beginner in this language. My work was in compilation of conditions (if, else) and declaring of constants (const saved, const themeBtn, const htmlEl). I also made a button to the navigation bar.
+*  **Mistakes & bugs I ran into:** My main mistake was wrong compilation of conditions, I forgot about ';' and about that all condition is compiling parentheses. For instance, "if (current === 'light') {'condition'}" instead of "if current === ('light')"
 *  **What I learned:** I tried to understand the logic of this script. I learned compiling of conditions in JS (conditions in JS are similar to conditions in C++)

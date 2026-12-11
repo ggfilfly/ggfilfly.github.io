@@ -1,76 +1,129 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Engineering Portfolio</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-<!-- navigation bar -->  
-  <nav class="navbar navbar-expand-lg bg-body-tertiary">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="#">ggfilfly</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-        <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="#">Projects</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">Methodology</a>
-        </li>
-      </ul>
-      <form class="d-flex" role="search">
-        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
-        <button class="btn btn-outline-success" type="submit">Search</button>
-      </form>
-    </div>
-  </div>
-</nav>
-<!-- cards -->
-<main class="container py-5">
-  <section class="projects-grid">
-    <div class="card">
-  <div class="card-body">
-    <h5 class="card-title">ESP32 Scientific Calculator</h5>
-    <p class="card-text">information will be available soon!</p>
-    <a href="#" class="btn btn-primary mt-auto">Disable</a>
-  </div>
-</div>
-<div class="card">
-  <div class="card-body">
-    <h5 class="card-title">Ultrasonic Room Scanner v2.2</h5>
-    <p class="card-text">information will be available soon!</p>
-    <a href="#" class="btn btn-primary mt-auto">Disable</a>
-  </div>
-</div>
-<div class="card">
-  <div class="card-body">
-    <h5 class="card-title">Probability & Statistics Logger</h5>
-    <p class="card-text">information will be available soon!</p>
-    <a href="#" class="btn btn-primary mt-auto">Disable</a>
-  </div>
-</div>
-<div class="card">
-  <div class="card-body">
-    <h5 class="card-title">4WD Bluetooth Rover</h5>
-    <p class="card-text">information will be available soon!</p>
-    <a href="#" class="btn btn-primary mt-auto">Disable</a>
-  </div>
-</div>
-<div class="card">
-  <div class="card-body">
-    <h5 class="card-title">ESP32-S3 Voice AI Robot</h5>
-    <p class="card-text">information will be available soon!</p>
-    <a href="#" class="btn btn-primary mt-auto">Disable</a>
-  </div>
-</div>
-  </section>
-</main>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Engineering Portfolio</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- navigation bar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">ggfilfly</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#"
+                >Projects</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Methodology</a>
+            </li>
+          </ul>
+          <button
+            class="btn btn-outline-secondary me-2"
+            id="themeToggle"
+            type="button"
+          >
+            Dark Mode
+          </button>
+          <form class="d-flex" role="search">
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="Search"
+              aria-label="Search"
+            />
+            <button class="btn btn-outline-success" type="submit">
+              Search
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <!-- cards -->
+    <main class="container py-5">
+      <section class="projects-grid">
+        <div class="card">
+          <div class="card-body">
+            <h5 class="card-title">ESP32 Scientific Calculator</h5>
+            <p class="card-text">information will be available soon!</p>
+            <a href="#" class="btn btn-primary mt-auto">Disable</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h5 class="card-title">Ultrasonic Room Scanner v2.2</h5>
+            <p class="card-text">information will be available soon!</p>
+            <a href="#" class="btn btn-primary mt-auto">Disable</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h5 class="card-title">Probability & Statistics Logger</h5>
+            <p class="card-text">information will be available soon!</p>
+            <a href="#" class="btn btn-primary mt-auto">Disable</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h5 class="card-title">4WD Bluetooth Rover</h5>
+            <p class="card-text">information will be available soon!</p>
+            <a href="#" class="btn btn-primary mt-auto">Disable</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h5 class="card-title">ESP32-S3 Voice AI Robot</h5>
+            <p class="card-text">information will be available soon!</p>
+            <a href="#" class="btn btn-primary mt-auto">Disable</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+  </body>
 </html>
+<script>
+  const htmlEl = document.documentElement;
+  const themeBtn = document.getElementById("themeToggle");
+  const saved = localStorage.getItem("theme") || "light";
+  htmlEl.setAttribute("data-bs-theme", saved);
+  themeBtn.textContent = saved === "dark" ? "Light Mode" : "Dark Mode";
+  themeBtn.addEventListener("click", () => {
+    const current = htmlEl.getAttribute("data-bs-theme");
+    let next;
+    if (current === "light") {
+      next = "dark";
+      themeBtn.textContent = "Light Mode";
+    } else {
+      next = "light";
+      themeBtn.textContent = "Dark Mode";
+    }
+    htmlEl.setAttribute("data-bs-theme", next);
+    localStorage.setItem("theme", next);
+  });
+</script>
